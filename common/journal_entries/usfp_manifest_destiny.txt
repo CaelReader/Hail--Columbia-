@@ -1612,6 +1612,139 @@ usfp_je_monroe_doctrine = {
         }
     }
 
+    map_color = {
+        if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    is_in_geographic_region = geographic_region_old_world
+                }
+            }
+            value = "red"
+        }
+        else_if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    NOT = {
+                        is_in_geographic_region = geographic_region_old_world
+                    }
+                    is_subject = yes
+                    overlord ?= {
+                        is_in_geographic_region = geographic_region_old_world
+                    }
+                }
+            }
+            value = "orange"
+        }
+        else_if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    OR = {
+                        has_journal_entry = usfp_je_monroe_doctrine
+                        overlord ?= {
+                            has_journal_entry = usfp_je_monroe_doctrine
+                        }
+                    }
+                }
+            }
+            value = "old_glory_blue"
+        } else_if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    NOT = {
+                        is_country_type = decentralized
+                    }
+                    NOT = {
+                        is_in_geographic_region = geographic_region_old_world
+                    }
+                    OR = {
+                        is_subject = no
+                        overlord ?= {
+                            NOT = {
+                                is_in_geographic_region = geographic_region_old_world
+                            }
+                        }
+                    }
+                }
+            }
+            value = "blue_light"
+        }
+    }
+
+    map_tooltip = {
+        if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    is_in_geographic_region = geographic_region_old_world
+                }
+            }
+            custom_tooltip_no_bullet = "monroe_doctrine_old_world_owner"
+        }
+        else_if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    NOT = {
+                        is_in_geographic_region = geographic_region_old_world
+                    }
+                    is_subject = yes
+                    overlord ?= {
+                        is_in_geographic_region = geographic_region_old_world
+                    }
+                }
+            }
+            custom_tooltip_no_bullet = "monroe_doctrine_old_world_overlord"
+        }
+        else_if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    OR = {
+                        has_journal_entry = usfp_je_monroe_doctrine
+                        overlord ?= {
+                            has_journal_entry = usfp_je_monroe_doctrine
+                        }
+                    }
+                }
+            }
+            custom_tooltip_no_bullet = "monroe_doctrine_usa_owned"
+        } else_if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    NOT = {
+                        is_country_type = decentralized
+                    }
+                    NOT = {
+                        is_in_geographic_region = geographic_region_old_world
+                    }
+                    OR = {
+                        is_subject = no
+                        overlord ?= {
+                            NOT = {
+                                is_in_geographic_region = geographic_region_old_world
+                            }
+                        }
+                    }
+                }
+            }
+            custom_tooltip_no_bullet = "monroe_doctrine_independent"
+        }
+        if = {
+            limit = {
+                is_in_geographic_region = geographic_region_americas
+                owner ?= {
+                    is_country_type = decentralized
+                }
+            }
+            custom_tooltip_no_bullet = "monroe_doctrine_decentralized"
+        }
+    }
+
     should_be_pinned_by_default_uninvolved_or_context = no
 
     weight = 10
