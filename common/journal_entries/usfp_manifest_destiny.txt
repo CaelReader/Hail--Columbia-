@@ -686,6 +686,19 @@ usfp_je_westward_expansion = {
     map_color = {
         if = {
             limit = {
+                usfp_westward_expansion_zone = yes
+                usfp_westward_expansion_dixie_zone = no
+            }
+            value = "map_yankee_blue_potential"
+        } else_if = {
+            limit = {
+                usfp_westward_expansion_zone = yes
+                usfp_westward_expansion_dixie_zone = yes
+            }
+            value = "map_dixie_butternut_potential"
+        }
+        if = {
+            limit = {
                 state_region = {
                     is_homeland = cu:yankee
                 }
@@ -711,6 +724,9 @@ usfp_je_westward_expansion = {
     map_color_second = {
         if = {
             limit = {
+                owner ?= {
+                    has_journal_entry = usfp_je_westward_expansion
+                }
                 state_region = {
                     NOR = {
                         is_homeland = cu:yankee
@@ -724,6 +740,9 @@ usfp_je_westward_expansion = {
             value = "map_dixie_butternut"
         } else_if = {
             limit = {
+                owner ?= {
+                    has_journal_entry = usfp_je_westward_expansion
+                }
                 state_region = {
                     NOR = {
                         is_homeland = cu:yankee
@@ -785,6 +804,61 @@ usfp_je_westward_expansion = {
                 usfp_westward_expansion_dixie_zone = no
             }
             custom_tooltip_no_bullet = "yankee_eligible_homeland"
+        }
+        #Conditions
+        if = {
+            limit = {
+                owner ?= {
+                    has_journal_entry = usfp_je_westward_expansion
+                }
+                usfp_westward_expansion_zone = yes
+            }
+            #Split State
+            if = {
+                limit = {
+                    is_split_state = yes
+                }
+                custom_tooltip_no_bullet = "westward_expansion_is_split_state"
+            } else_if = {
+                limit = {
+                    is_split_state = no
+                }
+                custom_tooltip_no_bullet = "westward_expansion_is_not_split_state"
+            }
+            #Population
+            if = {
+                limit = {
+                    state_population > 60000
+                }
+                custom_tooltip_no_bullet = "westward_expansion_population_enough"
+            } else = {
+                custom_tooltip_no_bullet = "westward_expansion_population_not_enough"
+            }
+            #Animist Share
+            if = {
+                limit = {
+                    religion_percent_state = {
+                        target = rel:animist
+                        value < 0.3
+                    }
+                }
+                custom_tooltip_no_bullet = "westward_expansion_few_animists"
+            } else = {
+                custom_tooltip_no_bullet = "westward_expansion_too_many_animists"
+            }
+            #Heritage Group Pop
+            if = {
+                limit = {
+                    any_scope_pop = {
+                        culture = {
+                            shares_heritage_trait_group_with_any_primary_culture = root.owner
+                        }
+                    }
+                }
+                custom_tooltip_no_bullet = "westward_expansion_has_heritage_pop"
+            } else = {
+                custom_tooltip_no_bullet = "westward_expansion_has_no_heritage_pop"
+            }
         }
     }
 

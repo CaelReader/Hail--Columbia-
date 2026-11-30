@@ -1061,4 +1061,5 @@ Replaced all create_pop effects with move_partial_pop effects (this should fix w
 The chinese migrants to California are now Yue actually moving from Guangdong instead of Han being spawned from thin air
 The Dust Bowl now takes slightly longer to reach full desertification
 Second Revolution: State Atheism no longer grants +1 to Internationalism, instead the percent of Atheist population is added
-Minnesota is no longer a Yankee homeland at game start
+Minnesota and Iowa are no longer Yankee homelands at game start
+Updated Korean localization

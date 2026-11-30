@@ -14,6 +14,7 @@
 	}
 	s:STATE_IOWA = {
 		add_homeland = cu:algonquian
+        remove_homeland = cu:yankee
 	}
 	usfp_find_connecticut_sr_scope = yes
 	scope:connecticut_sr_scope = {
