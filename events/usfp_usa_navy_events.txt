@@ -17,7 +17,7 @@ usfp_usa_navy.1 = {
     flavor = usfp_usa_navy.1.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         has_global_variable = acw_recently_finished
@@ -116,7 +116,7 @@ usfp_usa_navy.2 = {
     flavor = usfp_usa_navy.2.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         #JE Start
@@ -180,7 +180,7 @@ usfp_usa_navy.3 = {
     flavor = usfp_usa_navy.3.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         #JE Complete

@@ -1062,4 +1062,5 @@ The chinese migrants to California are now Yue actually moving from Guangdong in
 The Dust Bowl now takes slightly longer to reach full desertification
 Second Revolution: State Atheism no longer grants +1 to Internationalism, instead the percent of Atheist population is added
 Minnesota and Iowa are no longer Yankee homelands at game start
+Indian Removal won't fail if you are contesting Georgia in a war
 Updated Korean localization

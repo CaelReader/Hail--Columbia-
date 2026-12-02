@@ -715,7 +715,7 @@ usfp_reconstruction.11 = {
 		video = "ep1_clandestine_meeting"
 	}
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	title = usfp_reconstruction.11.t
 	desc = usfp_reconstruction.11.d
 	flavor = usfp_reconstruction.11.f

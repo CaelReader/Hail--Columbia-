@@ -385,7 +385,7 @@ usfp_usa_labor.4 = {
 	dlc = dlc_usfp
 	duration = 3
 
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	trigger = {
 		exists = c:USA
@@ -795,7 +795,7 @@ usfp_usa_labor.7 = {
     flavor = usfp_usa_labor.7.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         exists = c:USA
@@ -1056,7 +1056,7 @@ usfp_usa_labor.9 = {
 	flavor = usfp_usa_labor.9.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	trigger = {
 		has_state_in_state_region = STATE_CALIFORNIA
@@ -1191,7 +1191,7 @@ usfp_usa_labor.10 = {
 	flavor = usfp_usa_labor.10.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	trigger = {
 		has_state_in_state_region = STATE_WASHINGTON

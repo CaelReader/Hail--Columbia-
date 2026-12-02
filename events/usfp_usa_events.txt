@@ -2122,7 +2122,7 @@ usfp_usa.25 = {
 	flavor = usfp_usa.25.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	trigger = {
 		any_scope_state = {
 			is_in_geographic_region = geographic_region_dixie_old
@@ -2182,7 +2182,7 @@ usfp_usa.26 = {
 	flavor = usfp_usa.26.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	trigger = {
 		c:USA ?= this
 		is_enacting_law = law_type:law_universal_suffrage
@@ -2288,7 +2288,7 @@ usfp_usa.27 = {
 	flavor = usfp_usa.27.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	trigger = {
 		c:USA ?= this
 		religion = rel:protestant
@@ -2384,7 +2384,7 @@ usfp_usa.28 = {
     flavor = usfp_usa.28.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
     trigger = {
         c:USA ?= this
         has_technology_researched = pan-nationalism
@@ -2525,7 +2525,7 @@ usfp_usa.29 = {
     flavor = usfp_usa.29.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
     trigger = {
         c:USA ?= this
         exists = c:JAP
@@ -2615,7 +2615,7 @@ usfp_usa.30 = {
 	flavor = usfp_usa.30.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	trigger = {
 		c:USA ?= this
 		in_election_campaign = no
@@ -2729,7 +2729,7 @@ usfp_usa.31 = {
 	flavor = usfp_usa.31.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	trigger = {
 		c:USA ?= this
 		is_at_war = yes
@@ -2879,7 +2879,7 @@ usfp_usa.32 = {
 	flavor = usfp_usa.32.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	trigger = {
 		has_state_in_state_region = STATE_CALIFORNIA
 		NOT = {
@@ -2989,7 +2989,7 @@ usfp_usa.33 = {
 	flavor = usfp_usa.33.f
 	dlc = dlc_usfp
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	trigger = {
 		has_state_in_state_region = STATE_PENNSYLVANIA
 		any_scope_state = {

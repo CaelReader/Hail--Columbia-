@@ -1996,7 +1996,7 @@ usfp_a_house_divided.19 = {
 usfp_a_house_divided.20 = {
 	type = country_event
 	placement = root
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	title = usfp_a_house_divided.20.t
 	desc = usfp_a_house_divided.20.d
 	flavor = usfp_a_house_divided.20.f
@@ -2138,7 +2138,7 @@ usfp_a_house_divided.21 = {
 usfp_a_house_divided.22 = {
 	type = country_event
 	placement = root
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	title = usfp_a_house_divided.22.t
 	desc = usfp_a_house_divided.22.d
 	flavor = usfp_a_house_divided.22.f
@@ -2256,7 +2256,7 @@ usfp_a_house_divided.22 = {
 usfp_a_house_divided.23 = {
 	type = country_event
 	placement = root
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	title = usfp_a_house_divided.23.t
 	desc = usfp_a_house_divided.23.d
 	flavor = usfp_a_house_divided.23.f
@@ -2411,7 +2411,7 @@ usfp_a_house_divided.23 = {
 usfp_a_house_divided.24 = {
 	type = country_event
 	placement = root
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	title = usfp_a_house_divided.24.t
 	desc = usfp_a_house_divided.24.d
 	flavor = usfp_a_house_divided.24.f

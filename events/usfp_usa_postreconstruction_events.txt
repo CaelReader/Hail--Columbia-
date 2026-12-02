@@ -124,7 +124,7 @@ usfp_usa_postreconstruction.2 = {
 	type = country_event
 	placement = scope:jim_crow_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.2.t
 	desc = usfp_usa_postreconstruction.2.d
@@ -298,7 +298,7 @@ usfp_usa_postreconstruction.3 = {
 	type = country_event
 	placement = scope:wilmington_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.3.t
 	desc = usfp_usa_postreconstruction.3.d
@@ -526,7 +526,7 @@ usfp_usa_postreconstruction.4 = {
 	type = country_event
 	placement = scope:maryland_scope
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.4.t
 	desc = usfp_usa_postreconstruction.4.d
@@ -630,7 +630,7 @@ usfp_usa_postreconstruction.5 = {
 	type = country_event
 	placement = scope:great_migration_exit_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.5.t
 	desc = usfp_usa_postreconstruction.5.d
@@ -844,7 +844,7 @@ usfp_usa_postreconstruction.6 = {
 	type = country_event
 	placement = scope:boxing_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.6.t
 	desc = usfp_usa_postreconstruction.6.d
@@ -1034,7 +1034,7 @@ usfp_usa_postreconstruction.7 = {
 	type = country_event
 	placement = scope:red_summer_start_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.7.t
 	desc = usfp_usa_postreconstruction.7.d
@@ -1744,7 +1744,7 @@ usfp_usa_postreconstruction.10 = {
 	type = country_event
 	placement = scope:black_wall_street_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.10.t
 	desc = usfp_usa_postreconstruction.10.d
@@ -1890,7 +1890,7 @@ usfp_usa_postreconstruction.11 = {
 	type = country_event
 	placement = scope:black_wall_street_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.11.t
 	desc = usfp_usa_postreconstruction.11.d
@@ -2022,7 +2022,7 @@ usfp_usa_postreconstruction.12 = {
 	type = country_event
 	placement = scope:film_state
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.12.t
 	desc = usfp_usa_postreconstruction.12.d
@@ -2113,7 +2113,7 @@ usfp_usa_postreconstruction.13 = {
 	type = country_event
 	placement = scope:kansas_scope
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.13.t
 	desc = usfp_usa_postreconstruction.13.d
@@ -2376,7 +2376,7 @@ usfp_usa_postreconstruction.14 = {
 	type = country_event
 	placement = scope:new_york_scope
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.14.t
 	desc = usfp_usa_postreconstruction.14.d
@@ -2571,7 +2571,7 @@ usfp_usa_postreconstruction.15 = {
 	type = country_event
 	placement = scope:great_return_target_1
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.15.t
 	desc = usfp_usa_postreconstruction.15.d
@@ -2878,7 +2878,7 @@ usfp_usa_postreconstruction.17 = {
 	type = country_event
 	placement = scope:dixie_redoubt_target
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.17.t
 	desc = usfp_usa_postreconstruction.17.d
@@ -3012,7 +3012,7 @@ usfp_usa_postreconstruction.18 = {
 	type = country_event
 	placement = scope:new_york_scope
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 
 	title = usfp_usa_postreconstruction.18.t
 	desc = usfp_usa_postreconstruction.18.d

@@ -18,7 +18,7 @@ usfp_debug.1 = {
     flavor = usfp_debug.1.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         OR = {

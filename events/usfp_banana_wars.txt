@@ -17,7 +17,7 @@ usfp_banana_wars.1 = {
     flavor = usfp_banana_wars.1.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         #JE Start
@@ -277,7 +277,7 @@ usfp_banana_wars.3 = {
     flavor = usfp_banana_wars.3.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         any_scope_state = {
@@ -470,7 +470,7 @@ usfp_banana_wars.4 = {
     flavor = usfp_banana_wars.4.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         #JE Start
@@ -635,7 +635,7 @@ usfp_banana_wars.5 = {
     flavor = usfp_banana_wars.5.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         #JE Button
@@ -717,7 +717,7 @@ usfp_banana_wars.6 = {
     flavor = usfp_banana_wars.6.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         any_scope_character = {
@@ -949,7 +949,7 @@ usfp_banana_wars.8 = {
     flavor = usfp_banana_wars.8.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
         any_scope_state = {

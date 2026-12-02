@@ -820,7 +820,7 @@ usfp_manifest_destiny.7 = {
 	flavor = usfp_manifest_destiny.7.f
 	dlc = dlc_usfp
 	duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
 	trigger = {
 		ig:ig_petty_bourgeoisie = {
@@ -3164,7 +3164,7 @@ usfp_manifest_destiny.29 = {
 	event_image = {
 		video = "europenorthamerica_london_center"
 	}
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
 	icon = "gfx/interface/icons/event_icons/hail_columbia_icon.dds"
@@ -3263,7 +3263,7 @@ usfp_manifest_destiny.30 = {
 	event_image = {
 		video = "southamerica_war_civilians"
 	}
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
 	icon = "gfx/interface/icons/event_icons/waving_flag_mexico.dds"
@@ -3413,7 +3413,7 @@ usfp_manifest_destiny.31 = {
 	event_image = {
 		video = "europenorthamerica_gold_prospectors"
 	}
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
 	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
@@ -3490,7 +3490,7 @@ usfp_manifest_destiny.32 = {
 	event_image = {
 		video = "votp_gunboat_diplomacy"
 	}
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
 
 	icon = "gfx/interface/icons/ai_strategy_icons/usfp_pacific_empire_strategy.dds"

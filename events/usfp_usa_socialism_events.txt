@@ -16,7 +16,7 @@ usfp_usa_socialism.1 = {
     flavor = usfp_usa_socialism.1.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
 
@@ -114,7 +114,7 @@ usfp_usa_socialism.2 = {
     flavor = usfp_usa_socialism.2.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
 
@@ -173,7 +173,7 @@ usfp_usa_socialism.3 = {
     flavor = usfp_usa_socialism.3.f
     dlc = dlc_usfp
     duration = 3
-    cooldown = { days = never_fire_again_modifier_time } #Once
+    fire_only_once = yes
 
     trigger = {
 

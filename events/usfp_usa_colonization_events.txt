@@ -304,7 +304,7 @@ usfp_usa_colonization.4 = {
 	type = country_event
 	placement = scope:haiti_scope
 	duration = 3
-	cooldown = { days = never_fire_again_modifier_time } #Once
+	fire_only_once = yes
 	title = usfp_usa_colonization.4.t
 	desc = usfp_usa_colonization.4.d
 	flavor = usfp_usa_colonization.4.f
