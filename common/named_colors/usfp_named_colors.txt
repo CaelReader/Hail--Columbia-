@@ -9,4 +9,5 @@
     map_dixie_butternut = rgb{ 204 154 91 }
     map_dixie_butternut_potential = rgb { 196 177 152 }
     old_glory_blue = rgb{ 0 33 71 }
+    map_afro_american = hsv{ 0.10 0.10 0.24 }
 }

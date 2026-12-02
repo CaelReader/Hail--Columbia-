@@ -106,6 +106,19 @@ acw_je_events.1 = {
 						add_claim = root
 					}
 				}
+                c:USA = {
+                    every_scope_state = {
+                        limit = {
+                            is_capital = no
+                            state_region = {
+                                is_homeland = cu:dixie
+                            }
+                        }
+                        state_region = {
+                            add_claim = scope:csa_scope
+                        }
+                    }
+                }
 				if = {
 					limit = { 
 						NOT = {
@@ -126,6 +139,40 @@ acw_je_events.1 = {
 					name = usfp_slave_power_modifier
 					years = 20
 				}
+                random_diplomatic_play = {
+                    limit = {
+                        any_scope_play_involved = {
+                            scope:csa_scope ?= this
+                        }
+                    }
+                    save_scope_as = acw_scope
+                }
+                c:USA = {
+                    every_scope_state = {
+                        limit = {
+                            has_claim_by = scope:csa_scope
+                        }
+                        scope:acw_scope ?= {
+                            add_war_goal = {
+                                type = return_state
+                                holder = scope:csa_scope
+                                target_state = prev
+                            }
+                        }
+                    }
+                }
+                every_scope_state = {
+                    limit = {
+                        has_claim_by = c:USA
+                    }
+                    scope:acw_scope ?= {
+                        add_war_goal = {
+                            type = return_state
+                            holder = c:USA
+                            target_state = prev
+                        }
+                    }
+                }
 			}
 		}
 		else = {

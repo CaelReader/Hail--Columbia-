@@ -283,6 +283,88 @@ je_acw_countdown = {
 	}
 	progressbar = yes
 	weight = 10000
+
+
+    map_color = {
+        if = {
+            limit = {
+                owner = {
+                    has_journal_entry = je_acw_countdown
+                }
+            }
+            if = {
+                limit = {
+                    is_slave_state = yes
+                    is_incorporated = yes
+                }
+                value = "map_dixie_butternut"
+            } else_if = {
+                limit = {
+                    is_slave_state = no
+                    is_incorporated = yes
+                }
+                value = "map_yankee_blue"
+            } else_if = {
+                limit = {
+                    is_incorporated = no
+                    OR = {
+                        state_region = s:STATE_KANSAS
+                        state_region = {
+                            is_homeland = cu:dixie
+                        }
+                        usfp_westward_expansion_dixie_zone = yes
+                    }
+                }
+                value = "map_dixie_butternut_potential"
+            } else_if = {
+                limit = {
+                    is_incorporated = no
+                }
+                value = "map_yankee_blue_potential"
+            }
+        }
+    }
+
+    map_tooltip = {
+        if = {
+            limit = {
+                owner = {
+                    has_journal_entry = je_acw_countdown
+                }
+            }
+            if = {
+                limit = {
+                    is_slave_state = yes
+                    is_incorporated = yes
+                }
+                custom_tooltip_no_bullet = "acw_slave_state_tt"
+            } else_if = {
+                limit = {
+                    is_slave_state = no
+                    is_incorporated = yes
+                }
+                custom_tooltip_no_bullet = "acw_free_state_tt"
+            } else_if = {
+                limit = {
+                    is_incorporated = no
+                    OR = {
+                        state_region = s:STATE_KANSAS
+                        state_region = {
+                            is_homeland = cu:dixie
+                        }
+                        usfp_westward_expansion_dixie_zone = yes
+                        is_in_geographic_region = geographic_region_caribbean_coast
+                    }
+                }
+                custom_tooltip_no_bullet = "acw_slave_territory_tt"
+            } else_if = {
+                limit = {
+                    is_incorporated = no
+                }
+                custom_tooltip_no_bullet = "acw_free_territory_tt"
+            }
+        }
+    }
 }
 
 je_acw_war = {
@@ -854,6 +936,76 @@ je_acw_reconstruction = {
 
 	timeout = 4380
 	should_be_pinned_by_default_uninvolved_or_context = yes
+
+    map_color = {
+        if = {
+            limit = {
+                owner = {
+                    has_journal_entry = je_acw_reconstruction
+                }
+            }
+            if = {
+                limit = {
+                    state_region = {
+                        is_homeland = cu:dixie
+                    }
+                    any_scope_pop = { culture = cu:afro_american }
+                }
+                lerp = {
+                    min_color = "map_dixie_butternut" # color
+                    max_color = "map_afro_american" # color
+                    factor = "political_strength_share(cu:afro_american)"
+                }
+            }
+        }
+    }
+
+    map_color_second = {
+        if = {
+            limit = {
+                has_modifier = unreconstructed_state
+                is_incorporated = no
+            }
+            value = "csa_grey"
+        }
+        if = {
+            limit = {
+                has_decree = decree_usfp_radical_land_distribution
+            }
+            value = "green_dark"
+        }
+    }
+
+    map_tooltip = {
+        if = {
+            limit = {
+                has_modifier = unreconstructed_state
+                is_incorporated = no
+            }
+            custom_tooltip_no_bullet = "reconstruction_unincorporated_tt"
+        } else_if = {
+            limit = {
+                owner = {
+                    has_variable = csa_will_spawn_var
+                }
+                state_region = {
+                    is_homeland = cu:dixie
+                }
+                NOT = {
+                    has_variable = csa_state
+                }
+            }
+            custom_tooltip_no_bullet = "reconstruction_non_rebel_dixie_state_tt"
+        }
+        custom_tooltip_no_bullet = "reconstruction_dixie_radicals_tt"
+        custom_tooltip_no_bullet = "reconstruction_afro_americans_tt"
+        if = {
+            limit = {
+                has_decree = decree_usfp_radical_land_distribution
+            }
+            custom_tooltip_no_bullet = "reconstruction_radical_land_decree_tt"
+        }
+    }
 }
 
 je_acw_reincorporate = {

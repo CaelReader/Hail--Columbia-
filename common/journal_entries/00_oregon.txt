@@ -2,10 +2,11 @@
 je_oregon = {
 	icon = "gfx/interface/icons/event_icons/event_map.dds"
 
-	group = je_group_us_expansion_global
+	group = je_group_usa_manifest_destiny
     activation_description = {
         always = yes
     }
+    context = none
     should_show_when_not_involved = {
         OR = {
             this = c:USA

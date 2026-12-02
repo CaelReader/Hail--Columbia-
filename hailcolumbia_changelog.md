@@ -1053,6 +1053,9 @@ Fixed Oregon Treaty not removing claims properly
     Fixed some script errors in events
 
 # 10.1 "Debs"
+Added JE Mapmodes for the following JEs: A House Divided, Missouri Compromise, Reconstruction, Westward Expansion, Monroe Doctrine
+Merged hotfix change where USA starts with liberalism_2 and liberalism_3 JEs, deprecated liberalism_1 overwrite
+Merged 1.15 changes to Greener Grass Campaign
 Fixed Transcontinental Railroad JE appearing in the list for other countries
 Fixed a few events firing for non-usa countries
 Mexican Occupation JE now invalids if you gain Mexican primary culture through other means
@@ -1063,4 +1066,5 @@ The Dust Bowl now takes slightly longer to reach full desertification
 Second Revolution: State Atheism no longer grants +1 to Internationalism, instead the percent of Atheist population is added
 Minnesota and Iowa are no longer Yankee homelands at game start
 Indian Removal won't fail if you are contesting Georgia in a war
+Confederate Landowners (and any other released American countries) now match the Supremacist ideology of the USA's landowners
 Updated Korean localization

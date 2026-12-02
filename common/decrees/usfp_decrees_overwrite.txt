@@ -1,8 +1,17 @@
 ﻿REPLACE:decree_greener_grass_campaign = {
     texture = "gfx/interface/icons/decree/decree_greener_grass_campaign.dds"
+    country_trigger = {
+        custom_tooltip = {
+            text = tsarpoints_decree_not_upgraded_tt
+            NOT = { has_variable = tsarpoints_upgraded_greener_grass_campaign }
+            NOT = { overlord ?= { has_variable = tsarpoints_upgraded_greener_grass_campaign } }
+        }
+    }
+
     state_trigger = {
+        NOT = { has_decree = decree_greener_grass_campaign_tsarpoints }
         is_isolated_from_market = no
-        #USFP: prevent stacking Greener Grass with Homestead Act
+        #USFP
         NOR = {
             has_modifier = usfp_homestead_act_modifier
             has_modifier = usfp_gold_rush_lawlessness
@@ -26,7 +35,7 @@
                     occupancy < 0.75
                 }
             }
-            add = 50
+            add = 10
         }
         if = {
             limit = {
@@ -35,7 +44,7 @@
                     occupancy < 0.5
                 }
             }
-            add = 50
+            add = 15
         }
         if = {
             limit = {
@@ -44,7 +53,7 @@
                     occupancy < 0.25
                 }
             }
-            add = 50
+            add = 25
         }
         if = {
             limit = {
@@ -101,6 +110,48 @@
                 is_in_geographic_region = geographic_region_korea
             }
             add = 500
+        }
+        if = {
+            limit = {
+                scope:country = {
+                    has_journal_entry = je_russification
+                }
+                culture_percent_state = {
+                    target = cu:russian
+                    value < je_russification_decree_russian_culture_target # set in event_values
+                }
+                OR = {
+                    is_in_geographic_region = geographic_region_finland_old
+                    is_in_geographic_region = geographic_region_baltic_states_old
+                    is_in_geographic_region = geographic_region_poland_old
+                }
+            }
+            add = 250
+        }
+        if = {
+            limit = {
+                scope:country = {
+                    has_journal_entry = je_tp_tsar_heir_of_alexander
+                    NOT = { has_variable = je_tp_tsar_heir_of_alexander_button_1_complete }
+                }
+                state_region = {
+                    this = s:STATE_OUTER_MANCHURIA
+                }
+            }
+            add = 500
+        }
+        if = {
+            limit = {
+                scope:country = {
+                    has_journal_entry = je_tp_pool_develop_frontier
+                }
+                OR = {
+                    is_in_geographic_region = geographic_region_siberia
+                    is_in_geographic_region = geographic_region_central_asia
+                    is_in_geographic_region = geographic_region_caucasus_old
+                }
+            }
+            multiply = 1.5
         }
         if = {
             limit = {

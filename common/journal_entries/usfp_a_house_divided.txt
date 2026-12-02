@@ -59,6 +59,88 @@ je_usfp_a_house_divided_missouri_compromise = {
             usfp_break_compromises_effect = yes
         }
     }
+
+    map_color = {
+        if = {
+            limit = {
+                OR = {
+                    is_in_geographic_region = geographic_region_north_america
+                    state_region = {
+                        is_homeland = cu:yankee
+                    }
+                    usfp_westward_expansion_zone = yes
+                }
+            }
+            value = "map_yankee_blue"
+        }
+        if = {
+            limit = {
+                OR = {
+                    state_region = {
+                        is_homeland = cu:dixie
+                    }
+                    usfp_westward_expansion_dixie_zone = yes
+                    is_in_geographic_region = geographic_region_central_america
+                }
+            }
+            value = "map_dixie_butternut"
+        }
+    }
+
+    map_color_second = {
+        if = {
+            limit = {
+                state_region = s:STATE_CALIFORNIA
+            }
+            value = "red"
+        }
+    }
+
+    map_tooltip = {
+        if = {
+            limit = {
+                state_region = s:STATE_CALIFORNIA
+            }
+            custom_tooltip_no_bullet = "missouri_compromise_california_warn_tt"
+        }
+        else_if = {
+            limit = {
+                is_slave_state = yes
+                OR = {
+                    state_region = s:STATE_KENTUCKY
+                    state_region = s:STATE_WEST_VIRGINIA
+                    state_region = s:STATE_VIRGINIA
+                    state_region = s:STATE_DISTRICT_OF_COLUMBIA
+                    state_region = s:STATE_DELAWARE
+                    state_region = s:STATE_VIRGINIA
+                    state_region = s:STATE_MARYLAND
+                }
+            }
+            custom_tooltip_no_bullet = "missouri_compromise_grandfathered_tt"
+        } else_if = {
+            limit = {
+                OR = {
+                    state_region = {
+                        is_homeland = cu:dixie
+                    }
+                    usfp_westward_expansion_dixie_zone = yes
+                    is_in_geographic_region = geographic_region_central_america
+                }
+            }
+            custom_tooltip_no_bullet = "missouri_compromise_below_line_tt"
+        } else_if = {
+            limit = {
+                OR = {
+                    is_in_geographic_region = geographic_region_north_america
+                    state_region = {
+                        is_homeland = cu:yankee
+                    }
+                    usfp_westward_expansion_zone = yes
+                }
+            }
+            custom_tooltip_no_bullet = "missouri_compromise_above_line_tt"
+        }
+    }
 }
 
 #Bleeding Kansas: after the Missouri Compromise is broken

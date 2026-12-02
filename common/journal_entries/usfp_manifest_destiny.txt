@@ -724,6 +724,15 @@ usfp_je_westward_expansion = {
     map_color_second = {
         if = {
             limit = {
+                state_region = {
+                    is_homeland = cu:yankee
+                    is_homeland = cu:dixie
+                }
+            }
+            value = "map_dixie_butternut"
+        }
+        if = {
+            limit = {
                 owner ?= {
                     has_journal_entry = usfp_je_westward_expansion
                 }
@@ -766,21 +775,23 @@ usfp_je_westward_expansion = {
             }
             custom_tooltip_no_bullet = "american_superculture_homeland"
         }
-        else_if = {
+        if = {
             limit = {
                 state_region = {
                     is_homeland = cu:yankee
                 }
             }
             custom_tooltip_no_bullet = "yankee_homeland"
-        } else_if = {
+        }
+        if = {
             limit = {
                 state_region = {
                     is_homeland = cu:dixie
                 }
             }
             custom_tooltip_no_bullet = "dixie_homeland"
-        } else_if = {
+        }
+        if = {
             limit = {
                 state_region = {
                     NOR = {

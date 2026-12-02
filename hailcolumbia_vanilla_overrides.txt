@@ -52,7 +52,6 @@ ideology_abolitionist
 common/interest_groups/00_landowners.txt #to block any attraction to the Southern Planters outside of slave states
 common/interest_groups/00_rural_folk.txt
 
-common/journal_entries/00_liberalism.txt #to stop the US from getting it
 common/journal_entries/00_suffragists.txt #to stop the US from getting it
 common/journal_entries/00_acw_entries.txt
 common/journal_entries/00_indian_removal.txt
