@@ -749,6 +749,18 @@ je_acw_reconstruction = {
 				culture = cu:afro_american
 			}
 		}
+        every_scope_state = {
+            limit = {
+                OR = {
+                    has_modifier = usfp_deep_south_modifier
+                    has_modifier = usfp_upper_south_modifier
+                }
+            }
+            set_variable = {
+                name = radical_land_distribution
+                value = 0
+            }
+        }
 	}
 
 	scripted_button = usfp_reconstruction_enforce_rights_button
@@ -776,25 +788,6 @@ je_acw_reconstruction = {
 			5 = usfp_reconstruction.14 #Radical Reconstruction assassination
 			20 = usfp_reconstruction.15 #Rural Folk support Reconstruction
 		}
-		effect = {
-			# je:je_acw_reconstruction = {
-			# 	remove_modifier = usfp_reconstruction_white_fatigue_modifier
-			# 	add_modifier = {
-			# 		name = usfp_reconstruction_white_fatigue_modifier
-			# 		multiplier = var:reconstruction_var
-			# 	}
-			# 	remove_modifier = usfp_reconstruction_occupation_authority_modifier
-			# 	if = {
-			# 		limit = {
-			# 			"scripted_bar_progress(usfp_reconstruction_northern_will_progress_bar)" > 0
-			# 		}
-			# 		add_modifier = {
-			# 			name = usfp_reconstruction_occupation_authority_modifier
-			# 			multiplier = "scope:journal_entry.scripted_bar_progress(usfp_reconstruction_northern_will_progress_bar)"
-			# 		}
-			# 	}
-			# }
-		}
 	}
 
     scaling_modifiers_while_active = {
@@ -821,17 +814,6 @@ je_acw_reconstruction = {
 					}
 				}
 				save_scope_as = radical_land_distribution_state
-				if = {
-					limit = {
-						NOT = {
-							has_variable = radical_land_distribution
-						}
-					 }
-					 set_variable = {
-						name = radical_land_distribution
-						value = 1
-					 }
-				}
 				if = {
 					limit = {
 						has_variable = radical_land_distribution
@@ -997,7 +979,7 @@ je_acw_reconstruction = {
             }
             custom_tooltip_no_bullet = "reconstruction_non_rebel_dixie_state_tt"
         }
-        custom_tooltip_no_bullet = "reconstruction_dixie_radicals_tt"
+        custom_tooltip_no_bullet = "reconstruction_dixies_tt"
         custom_tooltip_no_bullet = "reconstruction_afro_americans_tt"
         if = {
             limit = {

@@ -1053,7 +1053,7 @@ Fixed Oregon Treaty not removing claims properly
     Fixed some script errors in events
 
 # 10.1 "Debs"
-Added JE Mapmodes for the following JEs: A House Divided, Missouri Compromise, Reconstruction, Westward Expansion, Monroe Doctrine
+Added JE Mapmodes for the following JEs: A House Divided, Missouri Compromise, Reconstruction, Westward Expansion, Monroe Doctrine, Banana Wars, Dust Bowl
 Merged hotfix change where USA starts with liberalism_2 and liberalism_3 JEs, deprecated liberalism_1 overwrite
 Merged 1.15 changes to Greener Grass Campaign
 Fixed Transcontinental Railroad JE appearing in the list for other countries

@@ -281,4 +281,148 @@
     weight = 10
 
     can_revolution_inherit = yes
+
+    map_color = {
+        if = {
+            limit = {
+                is_in_geographic_region = geographic_region_caribbean_coast
+            }
+            value = "grey"
+        }
+        if = {
+            limit = {
+                is_in_geographic_region = geographic_region_caribbean_coast
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        OR = {
+                            is_in_customs_union_with = c:USA
+                            any_scope_treaty = {
+                                binds = c:USA
+                                any_scope_article = {
+                                    has_type = foreign_investment_rights
+                                    target_country = c:USA
+                                }
+                            }
+                        }
+                    }
+                }
+                value = "blue_light"
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        is_subject_of = c:USA
+                    }
+                }
+                value = "blue"
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        OR = {
+                            is_subject_of = c:USA
+                            is_in_customs_union_with = c:USA
+                            any_scope_treaty = {
+                                binds = c:USA
+                                any_scope_article = {
+                                    has_type = foreign_investment_rights
+                                    target_country = c:USA
+                                }
+                            }
+                        }
+                        OR = {
+                            has_law_or_variant = law_type:law_laissez_faire
+                            has_law_or_variant = law_type:law_extraction_economy
+                        }
+                        OR = {
+                            has_law_or_variant = law_type:law_autocracy
+                            has_law_or_variant = law_type:law_oligarchy
+                            has_law_or_variant = law_type:law_technocracy
+                            has_law_or_variant = law_type:law_single_party_state
+                        }
+                    }
+                }
+                value = "old_glory_blue"
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        has_law_or_variant = law_type:law_council_republic
+                    }
+                }
+                value = "reform_or_revolution_socialist_red"
+            }
+        }
+    }
+
+    map_tooltip = {
+        if = {
+            limit = {
+                is_in_geographic_region = geographic_region_caribbean_coast
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        OR = {
+                            is_in_customs_union_with = c:USA
+                            any_scope_treaty = {
+                                binds = c:USA
+                                any_scope_article = {
+                                    has_type = foreign_investment_rights
+                                    target_country = c:USA
+                                }
+                            }
+                        }
+                    }
+                }
+                custom_tooltip_no_bullet = "banana_wars_investment_target_tt"
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        is_subject_of = c:USA
+                    }
+                }
+                custom_tooltip_no_bullet = "banana_wars_subject_tt"
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        OR = {
+                            is_subject_of = c:USA
+                            is_in_customs_union_with = c:USA
+                            any_scope_treaty = {
+                                binds = c:USA
+                                any_scope_article = {
+                                    has_type = foreign_investment_rights
+                                    target_country = c:USA
+                                }
+                            }
+                        }
+                        OR = {
+                            has_law_or_variant = law_type:law_laissez_faire
+                            has_law_or_variant = law_type:law_extraction_economy
+                        }
+                        OR = {
+                            has_law_or_variant = law_type:law_autocracy
+                            has_law_or_variant = law_type:law_oligarchy
+                            has_law_or_variant = law_type:law_technocracy
+                            has_law_or_variant = law_type:law_single_party_state
+                        }
+                    }
+                }
+                custom_tooltip_no_bullet = "banana_wars_extractive_tt"
+            }
+            if = {
+                limit = {
+                    owner ?= {
+                        has_law_or_variant = law_type:law_council_republic
+                    }
+                }
+                custom_tooltip_no_bullet = "banana_wars_council_republic_tt"
+            }
+        }
+    }
 }

@@ -1583,3 +1583,99 @@ usfp_coal_wars_unionization_progress = {
 		desc = "industrialists_clout"
 	}
 }
+
+usfp_get_dixie_radicals = {
+    value = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:dixie
+            }
+            add = pop_radical_fraction
+        }
+    }
+    divide = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:dixie
+            }
+            add = 1
+        }
+        min = 1 # DIV/0 guard
+    }
+}
+
+usfp_get_dixie_loyalists = {
+    value = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:dixie
+            }
+            add = pop_loyalist_fraction
+        }
+    }
+    divide = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:dixie
+            }
+            add = 1
+        }
+        min = 1 # DIV/0 guard
+    }
+}
+
+usfp_get_afro_american_radicals = {
+    value = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:afro_american
+            }
+            add = pop_radical_fraction
+        }
+    }
+    divide = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:afro_american
+            }
+            add = 1
+        }
+        min = 1 # DIV/0 guard
+    }
+}
+
+usfp_get_afro_american_loyalists = {
+    value = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:afro_american
+            }
+            add = pop_loyalist_fraction
+        }
+    }
+    divide = {
+        every_scope_pop = {
+            limit = {
+                culture = cu:afro_american
+            }
+            add = 1
+        }
+        min = 1 # DIV/0 guard
+    }
+}
+
+usfp_get_afro_american_percentage = {
+    value = "culture_percent_state(cu:afro_american)"
+}
+
+usfp_get_afro_american_pol_str = {
+    value = "political_strength_share(cu:afro_american)"
+}
+
+usfp_get_dixie_percentage = {
+    value = "culture_percent_state(cu:dixie)"
+}
+
+usfp_get_dixie_pol_str = {
+    value = "political_strength_share(cu:dixie)"
+}

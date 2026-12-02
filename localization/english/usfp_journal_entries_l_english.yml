@@ -188,6 +188,12 @@ size_of_loans: "Size of [ROOT.GetCountry.GetAdjectiveNoFormatting] [concept_loan
 authority_deficit: "[concept_authority] Deficit"
 democratic_party_in_government: "Democratic [concept_party] [concept_in_government]"
 
+ reconstruction_unincorporated_tt: "[THIS.GetState.GetName] is an Unreconstructed State"
+ reconstruction_non_rebel_dixie_state_tt: "[THIS.GetState.GetName] is a [GetCulture('dixie').GetName] [concept_homeland] that was not part of the rebellion"
+ reconstruction_dixies_tt: "[SCOPE.sCulture('dixie').GetCustom('getPluralDemonym')] in [THIS.GetState.GetName] are #v [THIS.ScriptValue('usfp_get_dixie_percentage')|%]#! of the population, with #v [THIS.ScriptValue('usfp_get_dixie_pol_str')|%]#! of the [concept_political_strength]. #v [THIS.ScriptValue('usfp_get_dixie_radicals')|%]#! are [concept_radical] and #v [THIS.ScriptValue('usfp_get_dixie_loyalists')|%]#! are [concept_loyalist]"
+
+ reconstruction_radical_land_decree_tt: "[GetDecreeType('decree_usfp_radical_land_distribution').GetName] is active in [THIS.GetState.GetName] (#v [THIS.Var('radical_land_distribution').GetValue|0]/3#! years remaining)"
+
 decree_usfp_radical_land_distribution: "Confiscate Slaveholder Lands"
 decree_usfp_radical_land_distribution_desc: "Seize the land of former slave plantations and distribute them to the Freedmen who once worked them."
 unlocked_radical_land_distribution: "Has unlocked Confiscate Slaveholder Lands in the event Forty Acres and a Mule"
@@ -437,6 +443,10 @@ mexican_in_government: "[GetCulture('mexican').GetName] [concept_leader] [concep
  usa_released_all_latin_american_subjects: "Every [SCOPE.sCountry('usa_scope').GetAdjective] [concept_subject] in [GetGeographicRegion('geographic_region_latin_america').GetName] becomes independent"
  usa_has_investment_rights: "Has granted [concept_foreign_investment_rights] to [ROOT.GetCountry.GetName]"
  turmoil_over_50: "Has 50% or higher [concept_turmoil]"
+ banana_wars_investment_target_tt: "[THIS.GetState.GetOwner.GetName] is in our [concept_customs_union] or has granted us [concept_foreign_investment_rights]"
+ banana_wars_subject_tt: "[THIS.GetState.GetOwner.GetName] is our [concept_subject]"
+ banana_wars_extractive_tt: "[THIS.GetState.GetOwner.GetName] has the [GetLawType('law_laissez_faire').GetName] or [GetLawType('law_extraction_economy').GetName] [concept_law] along with an #tooltippable;tooltip:[GetPlayer.GetTooltipTag],authoritarian_governments_list_tt authoritarian#! [GetLawType('law_autocracy').GetGroup.GetName]"
+ banana_wars_council_republic_tt: "[THIS.GetState.GetOwner.GetName] is a [GetLawType('law_council_republic').GetName]"
 
  je_usfp_philippine_tutelage: "Benevolent Assimilation"
  je_usfp_philippine_tutelage_reason: "The [TopScope.sC('usa_scope').GetName] has imposed its sovereignty over the [TopScope.sC('philippines_scope').GetName] with the stated goal of uplifting and civilizing its people, in order to prepare the islands for eventual self-governance and independence.\n\n@information! The Progress Bar tracks the implementation of English-language education across the islands. When it reaches 100%, the [TopScope.sC('philippines_scope').GetName] will gain the [GetAmendmentType('amendment_english_second_language').GetName] [concept_amendment]."
@@ -477,6 +487,9 @@ progress_bar_complete: "The #b Progress Bar#! has reached 100%"
  dust_bowl_from_arable_land_stripped: "[concept_arable_land] removed from [Concept('concept_state', '$concept_states|q$')]"
  dust_bowl_shelterbelt_progress: "Great Plains Shelterbelt"
  usfp_dust_bowl_state_regions: "[THIS.GetStateRegion.GetName]: #variable [THIS.GetStateRegion.MakeScope.Var('dust_bowl_arable_land_stripped').GetValue|0]#!"
+ dust_bowl_arable_land_stripped_tt: "[THIS.GetState.GetStateRegion.GetName] has lost [THIS.GetState.GetStateRegion.Var('dust_bowl_arable_land_stripped').GetValue|0] [concept_arable_land]"
+ dust_bowl_dust_storm_ongoing_tt: "[THIS.GetState.GetStateRegion.GetName] has an ongoing [GetHarvestConditionType('usfp_dust_storm').GetName]"
+ dust_bowl_drought_ongoing_tt: "[THIS.GetState.GetStateRegion.GetName] has an ongoing [GetHarvestConditionType('drought').GetName]"
 
  usfp_dust_bowl_desertification_zero: "The #b Progress Bar#! has reached 0%"
  usfp_dust_bowl_desertification_full: "The #b Progress Bar#! has reached 100%"
