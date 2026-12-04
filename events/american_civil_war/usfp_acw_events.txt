@@ -949,6 +949,11 @@ usfp_acw.10 = {
 				years = 10
 				is_decaying = yes
 			}
+            leader =  {
+                add_modifier = {
+                    name = usfp_civil_war_hero
+                }
+            }
 		}
 		add_loyalists = {
 			value = medium_radicals
@@ -2000,7 +2005,7 @@ usfp_acw.19 = {
 		name = usfp_acw.19.a
 		default_option = yes
 		add_loyalists = {
-			value = medium_radicals
+			value = very_huge_radicals
 			culture = cu:afro_american
 			pop_type = soldiers
 		}

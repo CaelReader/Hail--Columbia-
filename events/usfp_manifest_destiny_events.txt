@@ -549,7 +549,7 @@ usfp_manifest_destiny.6 = {
 		usfp_anger_abolitionists_effect = { MULT = 0.5 }
 		usfp_mexican_north_purchase_effect = yes
 		change_infamy = {
-			add = -5
+			add = -10
 		}
 	}
 	
@@ -609,7 +609,7 @@ usfp_manifest_destiny.6 = {
 
 		create_incident = {
 			country = c:MEX
-			value = 25
+			value = 20
 		}
 		add_radicals = {
 			value = large_radicals

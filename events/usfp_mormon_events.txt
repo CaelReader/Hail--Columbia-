@@ -268,7 +268,7 @@ usfp_mormon.3 = {
                     limit = {
                         religion = rel:mormon
                     }
-                    change_poptype = peasants
+                    change_poptype = pop_type:peasants
                 }
             }
 			trigger_event = {

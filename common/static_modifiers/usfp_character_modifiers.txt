@@ -33,6 +33,7 @@ usfp_american_moses = {
 usfp_civil_war_hero = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_officer_positive.dds
 	character_popularity_add = 30
+    character_prominence_add = 10
 }
 
 usfp_public_sympathy = {

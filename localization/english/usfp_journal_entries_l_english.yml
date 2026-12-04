@@ -192,6 +192,7 @@ democratic_party_in_government: "Democratic [concept_party] [concept_in_governme
  reconstruction_non_rebel_dixie_state_tt: "[THIS.GetState.GetName] is a [GetCulture('dixie').GetName] [concept_homeland] that was not part of the rebellion"
  reconstruction_dixies_tt: "Dixies in [THIS.GetState.GetName] are #v [THIS.ScriptValue('usfp_get_dixie_percentage')|%]#! of the population. #v [THIS.ScriptValue('usfp_get_dixie_radicals')|%]#! are [concept_radical] and #v [THIS.ScriptValue('usfp_get_dixie_loyalists')|%]#! are [concept_loyalist]"
  reconstruction_afro_americans_tt: "Afro-Americans in [THIS.GetState.GetName] are #v [THIS.ScriptValue('usfp_get_afro_american_percentage')|%]#! of the population. #v [THIS.ScriptValue('usfp_get_afro_american_radicals')|%]#! are [concept_radical] and #v [THIS.ScriptValue('usfp_get_afro_american_loyalists')|%]#! are [concept_loyalist]"
+ reconstruction_unreconstructed_states: "Every Unreconstructed [concept_state]"
 
  #with #v [THIS.ScriptValue('usfp_get_dixie_pol_str')|%]#! of the [concept_political_strength]
 
@@ -438,7 +439,7 @@ mexican_in_government: "[GetCulture('mexican').GetName] [concept_leader] [concep
  usfp_mexican_integration_complete_tt: "The #bold Progress Bar#! has reached #bold 50000#!"
 
  usfp_je_banana_wars: "Banana Wars"
- usfp_je_banana_wars_reason: "Turmoil in Latin America threatens [ROOT.GetCountry.GetAdjective] interests, particularly those of influential [GetPopType('capitalists').GetName] and their investments in the region. Securing stability in the region would secure our sphere of influence as well as the profits of our [Concept('concept_company', '$concept_companies|q$')]. \n\nThis [concept_journal_entry] has a score and modifier that updates based on our interventions into the [GetGeographicRegion('geographic_region_caribbean_coast').GetName]:\n\n+1 Score for each [concept_state] owned by a [concept_country] that is in our [concept_customs_union] or has granted us [concept_foreign_investment_rights]\n+1 Score for each [concept_state] owned by a [concept_subject] of the [ROOT.GetCountry.GetName]\n+1 Score for each [concept_state] owned by a [concept_country] that meets one of the above criteria and also has the [GetLawType('law_laissez_faire').GetName] or [GetLawType('law_extraction_economy').GetName] [concept_law] along with an #tooltippable;tooltip:[GetPlayer.GetTooltipTag],authoritarian_governments_list_tt authoritarian#! [GetLawType('law_autocracy').GetGroup.GetName]\n-2 Score for each [concept_state] owned by a [GetLawType('law_council_republic').GetName]\n+1 Score for each [ROOT.GetCountry.GetAdjective] [concept_unincorporated_state]\n\n#italic Countries with an ongoing [concept_revolution] aren't counted.#!"
+ usfp_je_banana_wars_reason: "[concept_turmoil] in Latin America threatens [ROOT.GetCountry.GetAdjective] interests, particularly those of influential [GetPopType('capitalists').GetName] and their investments in the region. Securing stability in the region would secure our sphere of influence as well as the profits of our [Concept('concept_company', '$concept_companies|q$')]. \n\nThis [concept_journal_entry] has a score and modifier that updates based on our interventions into the [GetGeographicRegion('geographic_region_caribbean_coast').GetName]:\n\n+1 Score for each [concept_state] owned by a [concept_country] that is in our [concept_customs_union] or has granted us [concept_foreign_investment_rights]\n+1 Score for each [concept_state] owned by a [concept_subject] of the [ROOT.GetCountry.GetName]\n+1 Score for each [concept_state] owned by a [concept_country] that meets one of the above criteria and also has the [GetLawType('law_laissez_faire').GetName] or [GetLawType('law_extraction_economy').GetName] [concept_law] along with an #tooltippable;tooltip:[GetPlayer.GetTooltipTag],authoritarian_governments_list_tt authoritarian#! [GetLawType('law_autocracy').GetGroup.GetName]\n-2 Score for each [concept_state] owned by a [GetLawType('law_council_republic').GetName]\n+1 Score for each [ROOT.GetCountry.GetAdjective] [concept_unincorporated_state]\n\n#italic Countries with an ongoing [concept_revolution] aren't counted.#!"
  authoritarian_governments_list_tt: "[GetLawType('law_autocracy').GetName], [GetLawType('law_oligarchy').GetName], [GetLawType('law_technocracy').GetName], or [GetLawType('law_single_party_state').GetName]"
  usfp_je_banana_wars_goal: "The Progress Bar reaches 100%"
  close_banana_wars: "The #bold Banana Wars#! [concept_journal_entry] is removed"
@@ -453,6 +454,12 @@ mexican_in_government: "[GetCulture('mexican').GetName] [concept_leader] [concep
  banana_wars_subject_tt: "[THIS.GetState.GetOwner.GetName] is our [concept_subject]"
  banana_wars_extractive_tt: "[THIS.GetState.GetOwner.GetName] has the [GetLawType('law_laissez_faire').GetName] or [GetLawType('law_extraction_economy').GetName] [concept_law] along with an #tooltippable;tooltip:[GetPlayer.GetTooltipTag],authoritarian_governments_list_tt authoritarian#! [GetLawType('law_autocracy').GetGroup.GetName]"
  banana_wars_council_republic_tt: "[THIS.GetState.GetOwner.GetName] is a [GetLawType('law_council_republic').GetName]"
+ banana_wars_owned_state_incorporated_tt: "[THIS.GetState.GetName] is an [THIS.GetState.GetOwner.GetAdjective] [concept_incorporated_state]"
+ banana_wars_owned_state_unincorporated_tt: "[THIS.GetState.GetName] is an [THIS.GetState.GetOwner.GetAdjective] [concept_unincorporated_state]"
+ banana_wars_state_turmoil_tooltip: "[concept_turmoil] in [THIS.GetState.GetName] is [THIS.ScriptValue('usfp_get_state_turmoil')|%]"
+ banana_wars_country_turmoil_tooltip: "[concept_turmoil] in [THIS.GetState.GetOwner.GetName] is [THIS.GetState.GetOwner.MakeScope.ScriptValue('usfp_get_country_turmoil')|%]"
+ banana_wars_declared_bankruptcy_tt: "[THIS.GetState.GetOwner.GetName] has declared bankruptcy"
+ banana_wars_active_revolution_tt: "There is an ongoing [concept_revolution] in [THIS.GetState.GetOwner.GetName]"
 
  je_usfp_philippine_tutelage: "Benevolent Assimilation"
  je_usfp_philippine_tutelage_reason: "The [TopScope.sC('usa_scope').GetName] has imposed its sovereignty over the [TopScope.sC('philippines_scope').GetName] with the stated goal of uplifting and civilizing its people, in order to prepare the islands for eventual self-governance and independence.\n\n@information! The Progress Bar tracks the implementation of English-language education across the islands. When it reaches 100%, the [TopScope.sC('philippines_scope').GetName] will gain the [GetAmendmentType('amendment_english_second_language').GetName] [concept_amendment]."
@@ -493,7 +500,7 @@ progress_bar_complete: "The #b Progress Bar#! has reached 100%"
  dust_bowl_from_arable_land_stripped: "[concept_arable_land] removed from [Concept('concept_state', '$concept_states|q$')]"
  dust_bowl_shelterbelt_progress: "Great Plains Shelterbelt"
  usfp_dust_bowl_state_regions: "[THIS.GetStateRegion.GetName]: #variable [THIS.GetStateRegion.MakeScope.Var('dust_bowl_arable_land_stripped').GetValue|0]#!"
- dust_bowl_arable_land_stripped_tt: "[THIS.GetState.GetStateRegion.GetName] has lost [THIS.GetState.GetStateRegion.Var('dust_bowl_arable_land_stripped').GetValue|0] [concept_arable_land]"
+ dust_bowl_arable_land_stripped_tt: "[THIS.GetState.GetStateRegion.GetName] has a #variable [THIS.GetState.GetStateRegion.MakeScope.Var('dust_bowl_arable_land_stripped').GetValue|0+]#! penalty to [concept_arable_land] from desertification"
  dust_bowl_dust_storm_ongoing_tt: "[THIS.GetState.GetStateRegion.GetName] has an ongoing [GetHarvestConditionType('usfp_dust_storm').GetName]"
  dust_bowl_drought_ongoing_tt: "[THIS.GetState.GetStateRegion.GetName] has an ongoing [GetHarvestConditionType('drought').GetName]"
 

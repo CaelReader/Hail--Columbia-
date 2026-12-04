@@ -1067,4 +1067,6 @@ Second Revolution: State Atheism no longer grants +1 to Internationalism, instea
 Minnesota and Iowa are no longer Yankee homelands at game start
 Indian Removal won't fail if you are contesting Georgia in a war
 Confederate Landowners (and any other released American countries) now match the Supremacist ideology of the USA's landowners
+Reduced the Infamy cost for taking northern mexico to closer match rebalanced state infamy values
+Increased the infamy refund for paying for the mexican cession
 Updated Korean localization

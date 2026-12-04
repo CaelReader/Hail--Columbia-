@@ -81,7 +81,7 @@ usfp_filibuster.1 = {
 				}
 			}
 			c:usfp_SON = {
-                s:STATE_CALIFORNIA.region_state_USA = {
+                s:STATE_CALIFORNIA.region_state:USA = {
                     ordered_scope_pop = {
                         limit = {
                             culture = cu:dixie
@@ -94,7 +94,7 @@ usfp_filibuster.1 = {
                         position = 0
                         order_by = total_size
                         move_partial_pop = {
-                            state = c:USFP_SON.capital
+                            state = c:usfp_SON.capital
                             population_ratio = {
                                 value = 300 #LMAO
                                 divide = total_size
@@ -111,7 +111,7 @@ usfp_filibuster.1 = {
                                 culture = cu:dixie
                             }
                         }
-                        change_poptype = soldiers
+                        change_poptype = pop_type:soldiers
                     }
                 }
 				create_diplomatic_play = {

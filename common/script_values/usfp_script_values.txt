@@ -1668,14 +1668,14 @@ usfp_get_afro_american_percentage = {
     value = "culture_percent_state(cu:afro_american)"
 }
 
-usfp_get_afro_american_pol_str = {
-    value = "political_strength_share(cu:afro_american)"
-}
-
 usfp_get_dixie_percentage = {
     value = "culture_percent_state(cu:dixie)"
 }
 
-usfp_get_dixie_pol_str = {
-    value = "political_strength_share(cu:dixie)"
+usfp_get_state_turmoil = {
+    value = turmoil
+}
+
+usfp_get_country_turmoil = {
+    value = country_turmoil
 }

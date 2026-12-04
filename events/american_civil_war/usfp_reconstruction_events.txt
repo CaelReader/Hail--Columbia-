@@ -96,6 +96,7 @@ usfp_reconstruction.2 = {
 			culture = cu:dixie
 		}
 		every_scope_state = {
+            custom = reconstruction_unreconstructed_states
 			limit = {
 				has_modifier = unreconstructed_state
 			}
@@ -127,6 +128,7 @@ usfp_reconstruction.2 = {
 			usfp_reconstruction_swing_south = yes
 		}
 		every_scope_state = {
+            custom = reconstruction_unreconstructed_states
 			limit = {
 				has_modifier = unreconstructed_state
 			}
