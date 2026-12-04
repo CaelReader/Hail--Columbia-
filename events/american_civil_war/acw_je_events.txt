@@ -69,6 +69,7 @@ acw_je_events.1 = {
 	}
 
 	immediate = {
+        save_scope_as = usa_scope
 		if = {
 			limit = {
 				has_variable = csa_will_spawn_var
@@ -110,6 +111,10 @@ acw_je_events.1 = {
                     every_scope_state = {
                         limit = {
                             is_capital = no
+                            NOR = {
+                                state_region = s:STATE_MARYLAND
+                                state_region = s:STATE_DELAWARE
+                            }
                             state_region = {
                                 is_homeland = cu:dixie
                             }
@@ -339,6 +344,17 @@ acw_je_events.1 = {
 		}
 		
 	}
+
+    after = {
+        if = {
+            limit = {
+                has_variable = csa_will_spawn_var
+            }
+            custom_tooltip = acw_csa_war_goals_tt
+            custom_tooltip = acw_usa_war_goals_tt
+        }
+
+    }
 }
 
 # ACW end, reconstruction start
@@ -511,6 +527,9 @@ acw_je_events.2 = {
 				set_ideology = ideology:ideology_reformer
 			}
 		}
+        usfp_radicalize_dixies_in_country = {
+            RADICALS = large_radicals
+        }
 	}
 
 	#Reconstruction of the North
@@ -526,6 +545,9 @@ acw_je_events.2 = {
 		add_journal_entry = {
 			type = je_acw_wild_wild_west
 		}
+        usfp_radicalize_yankees_in_country = {
+            RADICALS = large_radicals
+        }
 	}
 
 	#CSA but we ban slavery now
@@ -557,6 +579,9 @@ acw_je_events.2 = {
 		ai_chance = {
 			base = 1000
 		}
+        usfp_radicalize_dixies_in_country = {
+            RADICALS = large_radicals
+        }
 	}
 	#CSA but without banning slavery
 	option = {
@@ -596,6 +621,9 @@ acw_je_events.2 = {
 				set_ideology = ideology:ideology_usfp_abolitionist_radical
 			}
 		}
+        usfp_radicalize_dixies_in_country = {
+            RADICALS = medium_radicals
+        }
 	}
 
 	after = {

@@ -2730,22 +2730,3 @@ usfp_second_revolution_cleanup = {
     remove_variable = usfp_second_revolution_current_var
     remove_variable = usfp_second_revolution_total_target
 }
-
-usfp_update_reconstruction_tooltip_values = {
-    set_variable = {
-        name = afro_american_percentage
-        value = "culture_percent_state(cu:afro_american)"
-    }
-    set_variable = {
-        name = afro_american_pol_str
-        value = "political_strength_share(cu:afro_american)"
-    }
-    set_variable = {
-        name = afro_american_radicals
-        value = usfp_get_afro_american_radicals
-    }
-    set_variable = {
-        name = afro_american_radicals
-        value = usfp_get_afro_american_radicals
-    }
-}

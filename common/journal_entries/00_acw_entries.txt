@@ -936,7 +936,7 @@ je_acw_reconstruction = {
                 lerp = {
                     min_color = "map_dixie_butternut" # color
                     max_color = "map_afro_american" # color
-                    factor = "political_strength_share(cu:afro_american)"
+                    factor = "culture_percent_state(cu:afro_american)"
                 }
             }
         }

@@ -245,9 +245,12 @@ usfp_reconstruction_radical_land_distribution_button = {
 
     effect = {
         add_radicals = {
-            value = very_large_radicals
+            value = very_huge_radicals
             culture = cu:dixie
             strata = upper
+        }
+        usfp_radicalize_dixies_in_country = {
+            RADICALS = large_radicals
         }
         if = {
             limit = {

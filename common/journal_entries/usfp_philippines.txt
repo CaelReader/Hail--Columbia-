@@ -2,7 +2,8 @@
     icon = "gfx/interface/icons/event_icons/waving_flags_usa_philippines.dds"
     dlc = dlc_usfp
     activation_description = { always = yes }
-    group =  je_group_us_expansion_global
+    group =  je_group_usa_manifest_destiny
+    context = none
 
     should_be_involved = {
         OR = {

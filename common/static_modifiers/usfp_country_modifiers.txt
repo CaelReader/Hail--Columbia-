@@ -91,7 +91,7 @@ usfp_albany_regency = {
 
 usfp_victory_over_nullification_crisis_modifier = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_america_positive.dds
-	country_legitimacy_base_add = 15
+	country_legitimacy_headofstate_add = 15
 }
 
 usfp_acw_union_modifier = {

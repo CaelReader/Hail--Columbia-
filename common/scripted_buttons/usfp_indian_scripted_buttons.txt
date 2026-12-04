@@ -72,6 +72,7 @@ usfp_indian_removal_cherokee_button = {
 		OR = {
 			c:CHE ?= {
 				is_country_alive = yes
+                is_subject_of = root
 			}
 			root = {
 				owns_entire_state_region = STATE_ALABAMA
@@ -120,6 +121,7 @@ usfp_indian_removal_chickasaw_button = {
 		OR = {
 			c:CSW ?= {
 				is_country_alive = yes
+                is_subject_of = root
 			}
 			root = {
 				owns_entire_state_region = STATE_MISSISSIPPI
