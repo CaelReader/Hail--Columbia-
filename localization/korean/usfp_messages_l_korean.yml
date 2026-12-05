@@ -181,3 +181,6 @@
  notification_usfp_coal_wars_state_unionized_desc: "[SCOPE.sState('new_union_state').GetName]의 [GetBuildingType('building_coal_mine').GetName]에서 #tooltippable;tooltip:[GetPlayer.GetTooltipTag],usfp_coal_wars_union_contract_tt $usfp_coal_wars_union_contract_tt$#!을(를) 확보했습니다."
  notification_usfp_coal_wars_state_unionized_tooltip: "#header $notification_usfp_coal_wars_state_unionized_name$#!\n$notification_usfp_coal_wars_state_unionized_desc$"
  usfp_coal_wars_union_contract_tt: "[GetStaticModifier('usfp_coal_wars_union_established_modifier').GetName|v]\n[GetStaticModifier('usfp_coal_wars_union_established_modifier').GetDesc]"
+ notification_usfp_china_laborers_leave_for_california_name: "금을 찾아 캘리포니아로"
+ notification_usfp_china_laborers_leave_for_california_desc: "[SCOPE.sState('guangdong_scope').GetName]의 [GetPopType('laborers').GetName]들이 우리의 [SCOPE.sLaw('chinese_migration_controls').GetName]을 우회하여 [SCOPE.sState('california_scope').GetName]으로 떠나기 시작했습니다."
+ notification_usfp_china_laborers_leave_for_california_tooltip: "#header $notification_usfp_china_laborers_leave_for_california_name$#!\n$notification_usfp_china_laborers_leave_for_california_desc$"
