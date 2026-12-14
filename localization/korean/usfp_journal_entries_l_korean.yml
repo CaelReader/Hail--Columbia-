@@ -351,7 +351,7 @@
  completed_dust_bowl_research: "대초원 보전 연구를 완료했습니다"
  dust_bowl_shelterbelt_begins: "시간이 지날수록 방풍림은 사막화 진행도 막대를 되돌리는 데 점점 더 크게 기여합니다."
  usfp_dust_bowl_desertification_bar: "사막화"
- usfp_dust_bowl_desertification_bar_desc: "사막화: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/1000)"
+ usfp_dust_bowl_desertification_bar_desc: "사막화: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/1200)"
  dust_bowl_from_droughts_or_dust_storms: "[GetHarvestConditionType('usfp_dust_storm').GetName] 또는 [GetHarvestConditionType('drought').GetName]이 발생 중인 [GetGeographicRegion('geographic_region_southern_great_plains').GetName]의 [Concept('concept_state', '$concept_states|q$')]"
  dust_bowl_from_arable_land_stripped: "[Concept('concept_state', '$concept_states|q$')]에서 감소한 [concept_arable_land]"
  dust_bowl_shelterbelt_progress: "대평원 방풍림"

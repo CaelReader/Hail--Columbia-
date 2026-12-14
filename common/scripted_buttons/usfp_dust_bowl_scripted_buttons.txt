@@ -69,7 +69,7 @@ usfp_dust_bowl_plant_shelterbelt_button = {
     effect = {
         set_variable = {
             name = dust_bowl_shelterbelt_progress
-            value = 0.2
+            value = 0.5
         }
         custom_tooltip = dust_bowl_shelterbelt_begins
         every_scope_state = {

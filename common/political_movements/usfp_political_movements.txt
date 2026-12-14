@@ -540,6 +540,9 @@ movement_usfp_neoconfederate = {
 	}
 
 	pop_support_trigger = {
+        religion = {
+            is_state_religion = root.owner
+        }
 		culture = {
 			has_discrimination_trait_group = heritage_group_european
 		}
@@ -732,11 +735,31 @@ movement_usfp_neoconfederate = {
 			}
 		}
 
-		multiply = { # Multiplied by 2x max
-			desc = "POP_RADICALS"
-			value = pop_radical_fraction
-			add = 1
-		}
+        if = {
+            limit = {
+                NOT = {
+                    culture = {
+                        has_discrimination_trait = language_anglophone
+                    }
+                }
+            }
+            multiply = {
+                desc = "not_anglophone"
+                value = 0.75
+            }
+        } else_if = {
+            limit = {
+                NOT = {
+                    culture = {
+                        has_discrimination_trait_group = language_group_germanic
+                    }
+                }
+            }
+            multiply = {
+                desc = "not_germanic_language"
+                value = 0.5
+            }
+        }
 
 		if = { # If a more radical movement exists, it'll poach radicals from this one.
 			limit = {
@@ -751,7 +774,13 @@ movement_usfp_neoconfederate = {
 				value = 1
 				subtract = pop_radical_fraction
 			}
-		}	
+		} else = {
+            multiply = { # Multiplied by 2x max
+                desc = "POP_RADICALS"
+                value = pop_radical_fraction
+                add = 1
+            }
+        }
 	}
 
 	revolution = {

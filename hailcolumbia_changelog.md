@@ -1071,3 +1071,12 @@ Confederate Landowners (and any other released American countries) now match the
 Reduced the Infamy cost for taking northern mexico to closer match rebalanced state infamy values
 Increased the infamy refund for paying for the mexican cession
 Updated Korean localization
+
+# 10.2 "Debs"
+Fixed broken state scope on Flight of the Nez Perce
+Coal Wars JE now adds new states to the JE if coal mines are built after it starts
+Doubled the growth rate of the Shelterbelt's impact on the Dust Bowl
+Non-anglophone pops are now less attracted to the Neoconfederate movement
+Only state religion pops will join the Neoconfederate movement
+Panama rebellion no longer occurs if Panama is the only state owned by Colombia
+Fixed some typos

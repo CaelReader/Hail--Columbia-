@@ -453,6 +453,9 @@ usfp_usa_roosevelt.6 = {
     fire_only_once = yes
 
     trigger = {
+        any_scope_state = {
+            count > 1
+        }
         OR = {
             c:CLM ?= this
             c:GCO ?= this

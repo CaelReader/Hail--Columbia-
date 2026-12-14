@@ -60,6 +60,8 @@ POP_SUPPORT_DIXIE_FARMERS: "[GetCulture('dixie').GetName] [GetPopType('farmers')
 POP_SUPPORT_DIXIE_SOLDIERS: "[GetCulture('dixie').GetName] [GetPopType('soldiers').GetName]"
 POP_SUPPORT_DIXIE_OFFICERS: "[GetCulture('dixie').GetName] [GetPopType('officers').GetName]"
 ABOLISHING_SUFFRAGE: "[Concept('concept_election', '$concept_election_voting_franchise|q$')] Under Threat"
+ not_anglophone: "Language is not [GetCulture('yankee').GetLanguageTrait.GetName]"
+ not_germanic_language: "Language is not [GetCulture('yankee').GetLanguageTrait.GetTraitGroup.GetName]"
 
 alert_usfp_ineligible_candidate_name: "Ineligible Presidential Candidate"
 alert_usfp_ineligible_candidate_desc: "The [concept_leader] of a [concept_powerful] [concept_interest_group] is not a #tooltippable;tooltip:[SCOPE.GetRootScope.GetCountry.GetTooltipTag],usfp_natural_born_citizens natural-born citizen#! and cannot run for [Concept('concept_ruler','$RULER_TITLE_PRESIDENT|q$')]."

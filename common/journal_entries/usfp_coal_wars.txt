@@ -211,6 +211,31 @@ usfp_je_coal_wars = {
                     }
                 }
             }
+            #new coal mine states
+            every_scope_state = {
+                limit = {
+                    has_building = building_coal_mine
+                    is_incorporated = yes
+                    NOT = {
+                        root = {
+                            is_target_in_variable_list = {
+                                name = usfp_coal_wars_states
+                                target = prev
+                            }
+                        }
+                    }
+                }
+                root = {
+                    add_to_variable_list = {
+                        name = usfp_coal_wars_states
+                        target = prev
+                    }
+                }
+                set_variable = {
+                    name = usfp_coal_wars_state_unionization
+                    value = 0
+                }
+            }
         }
         random_events = {
             chance_of_no_event = 50

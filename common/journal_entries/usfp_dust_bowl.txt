@@ -58,7 +58,7 @@
                 }
                 change_variable = {
                     name = dust_bowl_shelterbelt_progress
-                    add = 0.2
+                    add = 0.5
                 }
             }
         }

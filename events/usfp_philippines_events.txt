@@ -56,21 +56,23 @@ usfp_philippines.1 = {
             country = scope:philippines_scope
             months = 60
         }
-        create_diplomatic_pact = {
-            type = da_knowledge_sharing
-            country = c:PHI
-        }
-        create_diplomatic_pact = {
-            type = exempt_from_service
-            country = c:PHI
-        }
-        create_diplomatic_pact = {
-            type = decrease_payments
-            country = c:PHI
-        }
-        create_diplomatic_pact = {
-            type = da_support_regime
-            country = c:PHI
+        hidden_effect = {
+            create_diplomatic_pact = {
+                type = da_knowledge_sharing
+                country = c:PHI
+            }
+            create_diplomatic_pact = {
+                type = exempt_from_service
+                country = c:PHI
+            }
+            create_diplomatic_pact = {
+                type = decrease_payments
+                country = c:PHI
+            }
+            create_diplomatic_pact = {
+                type = da_support_regime
+                country = c:PHI
+            }
         }
         ai_chance = {
             base = 100

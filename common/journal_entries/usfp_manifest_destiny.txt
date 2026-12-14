@@ -1553,7 +1553,7 @@ usfp_je_monroe_doctrine = {
                         is_in_geographic_region = geographic_region_old_world
                     }
                 }
-
+                list_scopes = yes
             }
             any_state_in_americas = {
                 count = 0
@@ -1563,15 +1563,14 @@ usfp_je_monroe_doctrine = {
                         is_in_geographic_region = geographic_region_old_world
                     }
                 }
+                list_scopes = yes
             }
         }
         effect = {
             every_state_region_in_americas = {
-                if = {
-                    limit = {
-                        any_country_in_old_world = {
-                            has_claim = prev
-                        }
+                limit = {
+                    any_country_in_old_world = {
+                        has_claim = prev
                     }
                 }
                 every_country_in_old_world = {
