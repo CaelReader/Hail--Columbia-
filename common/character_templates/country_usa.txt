@@ -313,6 +313,7 @@ usa_roosevelt_character_template = {
     ideology = ideology_usfp_progressive #USFP
     interest_group = ig_petty_bourgeoisie
     birth_date = 1858.8.28
+    home_region = STATE_NEW_YORK
     dna = dna_roosevelt
 	ig_leader = yes
     traits = {

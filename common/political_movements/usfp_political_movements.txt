@@ -540,9 +540,7 @@ movement_usfp_neoconfederate = {
 	}
 
 	pop_support_trigger = {
-        religion = {
-            is_state_religion = root.owner
-        }
+        religion = rel:protestant
 		culture = {
 			has_discrimination_trait_group = heritage_group_european
 		}

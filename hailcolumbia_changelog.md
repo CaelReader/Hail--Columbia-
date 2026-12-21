@@ -1080,3 +1080,9 @@ Non-anglophone pops are now less attracted to the Neoconfederate movement
 Only state religion pops will join the Neoconfederate movement
 Panama rebellion no longer occurs if Panama is the only state owned by Colombia
 Fixed some typos
+
+# 10.3 "Debs"
+Gilded Age JE can't activate if Industrialists are marginalized
+Gilded Age JE will last at least 1 year after activating
+Teddy Roosevelt is now properly from New York
+Fixed more typos

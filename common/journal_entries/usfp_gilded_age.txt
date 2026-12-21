@@ -34,6 +34,9 @@ usfp_gilded_age = {
 			has_law_or_variant = law_type:law_laissez_faire
 			year >= 1873
 		}
+        ig:ig_industrialists = {
+            ig_counts_as_marginal = no
+        }
 		OR = {
 			ig:ig_industrialists = {
 				is_powerful = yes
@@ -117,6 +120,10 @@ usfp_gilded_age = {
         color = "blue_negative"
         conclusion_desc = je_standard_failure_conclusion_desc
         trigger = {
+            custom_tooltip = {
+                text = je_bolsheviks_grace_over_tt
+                scope:journal_entry.journal_entry_age > 365
+            }
             OR = {
                 ig:ig_industrialists = {
                     ig_counts_as_marginal = yes
@@ -137,8 +144,6 @@ usfp_gilded_age = {
                     }
                     government_legitimacy >= 51
                 }
-
-
                 has_law_or_variant = law_type:law_council_republic
                 AND = {
                     has_law_or_variant = law_type:law_elected_bureaucrats

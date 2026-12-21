@@ -10,3 +10,21 @@ INJECT:pm_religious_bureaucrats = {
 		law_usfp_nominal_separation
 	}
 }
+
+INJECT:pm_serfdom_no = {
+    unlocking_laws = {
+        law_usfp_tribal_land_ownership
+    }
+}
+
+INJECT:pm_hereditary_bureaucrats = {
+    unlocking_laws = {
+        law_usfp_fraternities
+    }
+}
+
+INJECT:pm_professional_bureaucrats = {
+    disallowing_laws = {
+        law_usfp_fraternities
+    }
+}
