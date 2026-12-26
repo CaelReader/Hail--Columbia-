@@ -680,9 +680,9 @@ usfp_mexico_attacks_usa = {
 		if = {
 			limit = { 
 				exists = c:MEX
-				scope:initiator = c:MEX
+				scope:initiator ?= c:MEX
 				exists = c:USA
-				scope:target = c:USA
+				scope:target ?= c:USA
 				c:USA = {
 					NOT = {
 						has_variable = destiny_manifested_mexican_aggression
@@ -1227,7 +1227,7 @@ on_diplomatic_play_started = {
 
 usfp_manifest_destiny_decay_reset = {
 	effect = {
-		scope:initiator = {
+		scope:initiator ?= {
 			if = {
 				limit = {
 					has_journal_entry = usfp_manifest_destiny_main
@@ -1322,6 +1322,9 @@ on_harvest_condition_started_in_country = {
 usfp_dust_bowl_action = {
     trigger = {
         has_global_variable = dust_bowl_ongoing
+        scope:state ?= {
+            is_in_geographic_region = geographic_region_southern_great_plains
+        }
     }
 	effect = {
 		if = {

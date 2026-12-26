@@ -68,7 +68,7 @@
     }
 
     chance = {
-        value = 50
+        value = 12
         if = {
             limit = {
                 is_in_geographic_region = geographic_region_southern_great_plains

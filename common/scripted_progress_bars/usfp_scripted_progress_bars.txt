@@ -605,7 +605,7 @@ usfp_dust_bowl_desertification_bar = {
     is_inverted = yes
     default_bad = yes
 
-    start_value = 200
+    start_value = 100
     min_value = 0
     max_value = 1200
 
@@ -636,7 +636,7 @@ usfp_dust_bowl_desertification_bar = {
                 }
                 add = state_region.var:dust_bowl_arable_land_stripped
             }
-            multiply = -1
+            multiply = -0.5
             desc = "dust_bowl_from_arable_land_stripped"
         }
         #small anti-progress from farming technique development

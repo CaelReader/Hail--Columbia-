@@ -1086,3 +1086,9 @@ Gilded Age JE can't activate if Industrialists are marginalized
 Gilded Age JE will last at least 1 year after activating
 Teddy Roosevelt is now properly from New York
 Fixed more typos
+
+# 10.4 "Debs"
+Halved arable land impact on dust bowl desertification
+Reduced the frequency of dust storms
+Fixed incorrect power bloc trigger on roosevelt agenda
+Updated korean translation

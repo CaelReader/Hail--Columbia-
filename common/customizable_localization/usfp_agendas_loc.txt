@@ -582,7 +582,7 @@ usfp_agenda_roosevelt_power_bloc_checkbox = {
                     is_power_bloc_leader = yes
                     num_power_bloc_members_script >= 7
                     power_bloc.current_cohesion_percentage >= 0.90
-                    power_bloc.power_bloc_rank >= 3
+                    power_bloc.power_bloc_rank <= 3
                 }
             }
         }
@@ -594,7 +594,7 @@ usfp_agenda_roosevelt_power_bloc_checkbox = {
                 is_power_bloc_leader = yes
                 num_power_bloc_members_script >= 7
                 power_bloc.current_cohesion_percentage >= 0.90
-                power_bloc.power_bloc_rank >= 3
+                power_bloc.power_bloc_rank <= 3
             }
         }
         localization_key = checkbox_ticked

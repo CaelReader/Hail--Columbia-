@@ -953,7 +953,7 @@ usfp_get_roosevelt_diplomacy_score = {
                     is_power_bloc_leader = yes
                     num_power_bloc_members_script > 7
                     power_bloc.current_cohesion_percentage >= 0.90
-                    power_bloc.power_bloc_rank >= 3
+                    power_bloc.power_bloc_rank <= 3
                 }
             }
             add = 1
