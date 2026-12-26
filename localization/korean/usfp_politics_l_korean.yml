@@ -125,3 +125,5 @@
  amendment_usfp_second_revolution_americanist_education_desc: "애국 교육 기준은 미국 혁명사를, 미국 국민을 자유와 사회주의의 최종적 승리로 이끄는 길에 독보적으로 올려놓은 역사적 과정으로 묘사하고 있습니다."
  amendment_usfp_second_revolution_internationalist_education: "국제주의 교육"
  amendment_usfp_second_revolution_internationalist_education_desc: "다언어 교육 프로그램은 미국 역사에서 문화 교류가 차지하는 역할을 강조하는 한편, 이전 헌법 질서의 범죄를 부각시키고 있습니다."
+ not_anglophone: "언어가 [GetCulture('yankee').GetLanguageTrait.GetName]이(가) 아님"
+ not_germanic_language: "언어가 [GetCulture('yankee').GetLanguageTrait.GetTraitGroup.GetName]이(가) 아님"
